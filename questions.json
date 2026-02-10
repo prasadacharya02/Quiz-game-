@@ -1,0 +1,37 @@
+{
+  "quiz": [
+    {
+      "type": "mcq",
+      "question": "Which language is primarily used for web page structure?",
+      "options": ["Python", "HTML", "Java", "C++"],
+      "answer": "HTML"
+    },
+    {
+      "type": "mcq",
+      "question": "What does CPU stand for?",
+      "options": [
+        "Central Processing Unit",
+        "Computer Processing Unit",
+        "Central Programming Unit",
+        "Control Processing Unit"
+      ],
+      "answer": "Central Processing Unit"
+    },
+    {
+      "type": "fill",
+      "question": "______ is the permanent memory of a computer.",
+      "answer": "ROM"
+    },
+    {
+      "type": "mcq",
+      "question": "Which of the following is an operating system?",
+      "options": ["Python", "Windows", "HTML", "SQL"],
+      "answer": "Windows"
+    },
+    {
+      "type": "fill",
+      "question": "Python is a ______ level programming language.",
+      "answer": "High"
+    }
+  ]
+}

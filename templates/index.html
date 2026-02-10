@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Game</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+{% if page == "welcome" %}
+    <!-- WELCOME + RULES -->
+    <h1>Quiz Game</h1>
+
+    <div class="rules">
+        <h3>Rules</h3>
+        <ul>
+            <li>Each correct answer gives 1 point</li>
+            <li>No negative marking</li>
+            <li>All questions must be answered</li>
+        </ul>
+    </div>
+
+    <form method="post">
+        <input type="hidden" name="action" value="start">
+        <button type="submit">Start Quiz</button>
+    </form>
+
+{% elif page == "quiz" %}
+    <!-- QUIZ PAGE -->
+    <h2>Question {{ qno }} of {{ total }}</h2>
+
+    <p class="question">{{ question.question }}</p>
+
+    {% if feedback %}
+        <p class="feedback">{{ feedback }}</p>
+    {% endif %}
+
+    <form method="post">
+        {% if question.type == "mcq" %}
+            {% for opt in question.options %}
+                <div class="option">
+                    <label>
+                        <input type="radio" name="answer" value="{{ opt }}" required>
+                        {{ opt }}
+                    </label>
+                </div>
+            {% endfor %}
+        {% else %}
+            <input type="text" name="answer" required>
+        {% endif %}
+
+        <input type="hidden" name="action" value="next">
+        <button type="submit">Next</button>
+    </form>
+
+{% elif page == "result" %}
+    <!-- FINAL RESULT -->
+    <h1>Final Result</h1>
+    <h2>Your Score: {{ score }} / {{ total }}</h2>
+
+    <p class="performance">{{ performance }}</p>
+
+    <a href="/?reset=1">
+        <button>Play Again</button>
+    </a>
+{% endif %}
+
+</div>
+
+</body>
+</html>

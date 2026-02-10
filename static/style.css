@@ -1,0 +1,88 @@
+/* ===== Global ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: #e6e6e6;
+}
+
+/* ===== Container ===== */
+.container {
+    width: 520px;
+    margin: 80px auto;
+    padding: 25px;
+    background: #151515;
+    border-radius: 10px;
+    border: 1px solid #2a2a2a;
+}
+
+/* ===== Headings ===== */
+h1, h2, h3 {
+    text-align: center;
+}
+
+/* ===== Rules ===== */
+.rules {
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+/* ===== Question ===== */
+.question {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* ===== Options ===== */
+.option {
+    margin: 8px 0;
+    padding: 8px;
+    background: #1c1c1c;
+    border-radius: 5px;
+}
+
+/* ===== Inputs ===== */
+input[type="radio"] {
+    accent-color: #9affc7;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    background: #101010;
+    border: 1px solid #333;
+    color: #e6e6e6;
+    border-radius: 5px;
+}
+
+/* ===== Feedback ===== */
+.feedback {
+    margin: 10px 0;
+    font-size: 14px;
+    color: #cccccc;
+}
+
+/* ===== Performance ===== */
+.performance {
+    text-align: center;
+    font-size: 15px;
+    margin: 15px 0;
+}
+
+/* ===== Buttons ===== */
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background: #1e1e1e;
+    border: 1px solid #9affc7;
+    color: #9affc7;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #9affc7;
+    color: #0f0f0f;
+}
